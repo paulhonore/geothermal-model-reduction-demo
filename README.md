@@ -138,10 +138,10 @@ Root mean square errors against the original full model (10 000 states) over 40 
 | output quantities | any combination; tick only the first one for the average temperature as the only output |
 | full model, reduced model | switch the curves on and off (solid: full, dashed: reduced) |
 | convergence charts | click a point to choose `l` |
-| temperature field | full field, field lifted from the reduced state, and their difference (test of the paper); colours from 0 to 40 °C, grey lines are the pipe walls, the colour scale of the difference follows the soil error, point at a picture to read the values |
+| temperature field | full field, field lifted from the reduced state, and their difference for the default 7-day test, with its own number of states (30 at the start); colours from 0 to 40 °C, grey lines are the pipe walls, the colour scale of the difference follows the soil error, point at a picture to read the values |
 | your own test | operating schedule and temperatures; fluid temperature while waiting from the full or from the reduced model |
 
-In the live demo the full model is the analogous model, from which the reduced model is built. It differs from the switching model only through the resting fluid while waiting. In the 72 hour test of the paper this gap is at most 3.6 K (outlet temperature), with a root mean square of at most 1.2 K, and it does not depend on `l`. The temperature fields are stored for this test only. Balanced truncation guarantees the outputs, not the field: the lifted field shows how much of it a few states carry.
+In the live demo the full model is the analogous model, from which the reduced model is built. It differs from the switching model only through the resting fluid while waiting. In the default 7-day test (the 72 hours of the paper, then a daily cycle) this gap is at most 3.6 K (outlet temperature), with a root mean square of at most 1.1 K, and it does not depend on `l`. The temperature fields are stored for this test only. Balanced truncation guarantees the outputs, not the field: the lifted field shows how much of it a few states carry.
 
 ## Next question
 
