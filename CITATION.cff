@@ -3,6 +3,7 @@ message: "If you use this demo, please cite it as below."
 title: "Model order reduction of a geothermal storage: interactive demo"
 abstract: "Interactive demo of model order reduction for a geothermal energy storage: how a model with a few states reproduces the temperatures of a model with many thousands. All results are precomputed."
 type: software
+doi: "10.5281/zenodo.25451699"
 authors:
   - family-names: Takam
     given-names: Paul Honore

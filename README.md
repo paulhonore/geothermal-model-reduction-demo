@@ -149,7 +149,7 @@ How can the reduced model run inside the optimisation loop?
 
 ## Citation
 
-Takam, P. H. (2026). *Model order reduction of a geothermal storage: interactive demo*. https://paulhonore.github.io/geothermal-model-reduction-demo/
+Takam, P. H. (2026). *Model order reduction of a geothermal storage: interactive demo*. https://paulhonore.github.io/geothermal-model-reduction-demo/ . DOI: [10.5281/zenodo.25451699](https://doi.org/10.5281/zenodo.25451699)
 
 Companion to the paper: Takam, P. H. and Wunderlich, R. (2024). *Model order reduction for the input–output behavior of a geothermal energy storage*. Journal of Engineering Mathematics 148, 12. https://doi.org/10.1007/s10665-024-10398-4
 
