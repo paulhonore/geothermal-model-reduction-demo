@@ -1,7 +1,7 @@
 {
   "title": "Model order reduction of a geothermal storage: interactive demo",
   "upload_type": "software",
-  "description": "Interactive demo of model order reduction for a geothermal energy storage: how a model with a few states reproduces the temperatures of a model with many thousands. All results are precomputed; the research code is not part of this repository.",
+  "description": "Interactive demo of model order reduction for a geothermal energy storage: how a model with a few states reproduces the temperatures of a model with many thousands. All results are precomputed.",
   "creators": [
     {
       "name": "Takam, Paul Honore",
