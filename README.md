@@ -12,4 +12,4 @@ Companion to the paper: Takam, P. H. and Wunderlich, R. (2024). *Model order red
 
 ## License
 
-[CC BY 4.0](LICENSE). The research code is not part of this repository.
+[CC BY 4.0](LICENSE).
