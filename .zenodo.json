@@ -1,0 +1,31 @@
+{
+  "title": "Model order reduction of a geothermal storage: interactive demo",
+  "upload_type": "software",
+  "description": "Interactive demo of model order reduction for a geothermal energy storage: how a model with a few states reproduces the temperatures of a model with many thousands. All results are precomputed; the research code is not part of this repository.",
+  "creators": [
+    {
+      "name": "Takam, Paul Honore",
+      "orcid": "0000-0002-1807-0088"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "geothermal energy storage",
+    "model order reduction",
+    "balanced truncation",
+    "input-output behavior"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://paulhonore.github.io/geothermal-model-reduction-demo/",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/s10665-024-10398-4",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

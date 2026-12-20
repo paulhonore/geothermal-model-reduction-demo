@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this demo, please cite it as below."
+title: "Model order reduction of a geothermal storage: interactive demo"
+abstract: "Interactive demo of model order reduction for a geothermal energy storage: how a model with a few states reproduces the temperatures of a model with many thousands. All results are precomputed."
+type: software
+authors:
+  - family-names: Takam
+    given-names: Paul Honore
+    orcid: "https://orcid.org/0000-0002-1807-0088"
+license: CC-BY-4.0
+repository-code: "https://github.com/paulhonore/geothermal-model-reduction-demo"
+url: "https://paulhonore.github.io/geothermal-model-reduction-demo/"
+keywords:
+  - geothermal energy storage
+  - model order reduction
+  - balanced truncation
+  - input-output behavior
+preferred-citation:
+  type: article
+  title: "Model order reduction for the input-output behavior of a geothermal energy storage"
+  authors:
+    - family-names: Takam
+      given-names: Paul Honore
+      orcid: "https://orcid.org/0000-0002-1807-0088"
+    - family-names: Wunderlich
+      given-names: Ralf
+  journal: "Journal of Engineering Mathematics"
+  volume: 148
+  year: 2024
+  doi: "10.1007/s10665-024-10398-4"
